@@ -3,6 +3,9 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="app.css">
         <title>Deen Reminder</title>
     </head>
@@ -10,21 +13,31 @@
     <body>
 
         <header>
-            <nav>
-                <ul>
-                    <li><a href=""><img src="images/pexels-abdullahg-11484349.jpg" alt="deen-logo" width="70px"></a></li>
-                    <li><a href="">Home</a></li>
-                    <li><a href="">Qur'an</a></li>
-                    <li><a href="">Hadith</a></li>
-                </ul>
+            <nav class="navbar">
+
+                <a href=""><img class="item1" src="images/pexels-abdullahg-11484349.jpg" alt="deen-logo" width="70px"></a>
+
+                <div class="item2">
+                    <div><a href="">Home</a></div>
+                    <div><a href="">Qur'an</a></div>
+                    <div><a href="">Hadith</a></div>
+                </div>
+
             </nav>
 
-            <h1>Strengthen your connection with Allah</h1>
-            <p>Daily reminders from the Qur'an, authentic Sunnah, and the lives of the Prophets to inspire you in your daily life.</p>
+            <div class="hero-section">
 
-            <a href="">Explore Reminders</a>
+                <div class="hero-text">
+                    <h1>Strengthen your connection <br> with Allah</h1>
+                    <p>Daily reminders from the Qur'an, authentic Sunnah, <br> and the lives of the Prophets to inspire you in your daily life.</p>
 
-            <img src="images/pexels-al-hoque-1424298043-37350650.jpg" alt="" width="300px">
+                    <a href="" class="button">Explore Reminders</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/pexels-al-hoque-1424298043-37350650.jpg" alt="">
+                </div>
+            </div>
         </header>
 
         <main>
@@ -47,7 +60,7 @@
             </section>
         </main>
 
-        <footer>
+        <footer class="footer">
             <p> &copy; 2026 Deen Reminder</p>
         </footer>
         
