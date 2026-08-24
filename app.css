@@ -11,13 +11,16 @@ body {
 
 h1 {
     font-size: 62px;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
+    line-height: 1.1;
 }
 
 h2 {
     font-size: 48px;
     text-align: center;
-    padding-top: 100px;
+    padding-top: 150px;
+    color: #1F2937;
+
 }
 
 h3 {
@@ -52,7 +55,6 @@ ul {
     padding: 20px 80px;
     gap: 1000px;
     border-bottom: 2px solid #a9841f;
-
 }
 
 .item1 {
@@ -70,7 +72,11 @@ ul {
 }
 
 .item2 a {
-    color: #fff;
+    color: #f8f5e9;
+}
+
+.item2 a:hover {
+    color: #d4af37;
 }
 
 .hero-section {
@@ -86,7 +92,8 @@ ul {
 }
 
 .hero-text p {
-    margin-bottom: 30px;
+    line-height: 1.5;
+    margin-bottom: 50px;
 }
 
 .connect {
@@ -95,7 +102,7 @@ ul {
 }
 
 .hero-image img {
-    width: 550px;
+    width: 600px;
     height: 380px;
     object-fit: cover;
     border-radius: 15px;
@@ -120,21 +127,29 @@ ul {
 .re-container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     flex-wrap: wrap;
-    padding-top: 100px;
-    gap: 65px;
+    padding-top: 160px;
+    gap: 80px;
     padding-bottom: 250px;
 }
 
 .re-img {
-    width: 300px;
+    width: 320px;
     height: 300px;
     border-radius: 5px;
     border: 2px solid #12372A;
+    object-fit: cover;
+}
+
+.img1 {
+}
+
+.img3 {
 }
 
 .img-text {
+    color: #1F2937;
     padding-top: 10px;
 }
 
